@@ -25,53 +25,6 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaidumarr&layout=compact&hide_border=true&theme=dark&bg_color=0b0b10&title_color=6ae3ff&text_color=e6e6eb&langs_count=8"/>
 </p>
 
-## About me
-
-Based in Seattle, Washington. I work across release management, platform delivery, backend systems, and product development—turning complex workflows into simple experiences.
-
-- 🚀 Release orchestration for iOS, Android, web, APIs, and production systems
-- 🧩 Configuration management, CI/CD, approvals, and deployment governance
-- 🌐 Building practical products for businesses and communities
-- 📷 Photo, video, travel, and storytelling through technology
-
-## Selected work
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### DevOps
-Release orchestration, validation gates, approvals, rollbacks, and production delivery.
-
-<span style="color:#6ae3ff">Release systems</span>
-
-</td>
-<td width="33%" valign="top">
-
-### Platform
-Configuration management, environment controls, service selectors, and versioning.
-
-<span style="color:#6ae3ff">Platform systems</span>
-
-</td>
-<td width="33%" valign="top">
-
-### Backend
-APIs, integrations, automation utilities, and data-driven product foundations.
-
-<span style="color:#6ae3ff">API development</span>
-
-</td>
-</tr>
-</table>
-
-## Technology
-
-<p>
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,prisma,postgres,aws,vercel,git,github,figma&perline=13"/>
-</p>
-
-**Focus:** Release Management · PMP · Scrum · CI/CD · Production Operations · Product Delivery
 
 ## 🐍 Contribution journey
 
