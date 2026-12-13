@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=ZAID%20UMAR&fontSize=58&fontColor=e6e6eb&fontAlignY=38&desc=PORTFOLIO%20%E2%80%A2%20TECH%20%E2%80%A2%20CREATIVE&descAlignY=60&descSize=14&color=0:0b0b10,55:111118,100:122227&animation=fadeIn" width="100%"/>
 
 
-<p>Developing products from scratch, building 32 web applications, and creating reliable releases and automations.</p>
+<p>Developing products from scratch, building 32 web applications, and creating reliable automations.</p>
 
 <a href="https://zaidofficial-31ghgssfo-zaidumar.vercel.app"><img src="https://img.shields.io/badge/ENTER%20MY%20PORTFOLIO-6ae3ff?style=for-the-badge&logo=vercel&logoColor=03161a"/></a>
 <a href="https://www.linkedin.com/in/zaid-u-aa45b8261/"><img src="https://img.shields.io/badge/LINKEDIN-14141b?style=for-the-badge&logo=linkedin&logoColor=6ae3ff"/></a>
